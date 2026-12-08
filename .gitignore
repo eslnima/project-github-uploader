@@ -1,0 +1,18 @@
+# Local uploader settings (never commit account/repository configuration)
+/.github-uploader/github-username.txt
+/.github-uploader/github-repository.txt
+/.github-uploader/*.token
+
+# Downloaded GitHub Actions artifacts
+/github-action-artifacts/
+
+# Common local secrets and temporary files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Keep documentation screenshots; these are intentional project assets.
